@@ -1,2 +1,3 @@
-# flex-code-reviewer-mfgd
-Automated issue comment bot repository
+# Flex Code Reviewer Mfgd
+
+Automated issue comment bot repository.
